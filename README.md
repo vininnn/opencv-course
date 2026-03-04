@@ -1,2 +1,2 @@
 # opencv-course
-freeCodeCamp's OpenCV &amp;  computer vision course.
+freeCodeCamp.org's OpenCV &amp;  computer vision course.
