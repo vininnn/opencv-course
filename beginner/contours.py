@@ -1,7 +1,7 @@
 import cv2 as cv
 import numpy as np
 
-img = cv.imread('beginner/photos/park.jpg')
+img = cv.imread('photos/park.jpg')
 
 cv.imshow('Photo', img)
 

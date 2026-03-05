@@ -11,7 +11,7 @@ import time
 #     return cv.resize(frame, dimensions, interpolation=cv.INTER_AREA)
 
 # Photos
-# img = cv.imread('beginner/photos/cat_large.jpg')
+# img = cv.imread('photos/cat_large.jpg')
 # cv.imshow('Photo', img)
 
 # photo_resized = rescaleFrame(img, scale=0.25)
@@ -44,7 +44,7 @@ while True:
         break
 
 # Videos
-# capture = cv.VideoCapture('beginner/videos/dog.mp4')
+# capture = cv.VideoCapture('videos/dog.mp4')
 
 # while True:
 #     isTrue, frame = capture.read()
