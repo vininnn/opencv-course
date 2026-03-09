@@ -11,6 +11,7 @@ cv.imshow('Blank', blank)
 gray = cv.cvtColor(img, cv.COLOR_BGR2GRAY)
 cv.imshow('Gray', gray)
 
+# Canny algorithm
 canny = cv.Canny(img, 125, 175)
 cv.imshow('Canny Edges', canny)
 

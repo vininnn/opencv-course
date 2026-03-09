@@ -30,4 +30,13 @@ cv.imshow('NOT Circle', bitwsise_not)
 # you also can make other bitwise operations like NOR and NAND by mescling AND, OR and NOT results
 # they work per pixel and per channel, applying logical operations to the binary values of each color channel (B, G, R)
 
+img = cv.imread('photos/cats.jpg')
+hsv = cv.cvtColor(img, cv.COLOR_BGR2HSV)
+cv.imshow('HSV', hsv)
+cv.imshow('Photo', img)
+cat_and = cv.bitwise_and(img, hsv)
+cat_or = cv.bitwise_or(img, hsv)
+cv.imshow('Photo AND', cat_and)
+cv.imshow('Photo OR', cat_or)
+
 cv.waitKey(0)
